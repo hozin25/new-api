@@ -16,4 +16,10 @@ along with this program. If not, see <https://www.gnu.org/licenses/>.
 
 For commercial licensing, please contact support@quantumnous.com
 */
-export { Button, type ButtonProps } from './button'
+
+// Button component (created in parallel task)
+export { Button } from './button'
+
+// Card component
+export { Card, CardHeader, CardTitle, CardContent } from './card'
+export type { CardProps, CardHeaderProps, CardTitleProps, CardContentProps } from './card'
