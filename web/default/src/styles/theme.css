@@ -171,49 +171,49 @@ For commercial licensing, please contact support@quantumnous.com
 }
 
 .dark {
-  /* OpenAI-like dark mode with a crisp charcoal canvas. */
-  --background: oklch(0.235 0 0);
-  --foreground: oklch(0.965 0 0);
-  --card: oklch(0.285 0 0);
-  --card-foreground: oklch(0.965 0 0);
-  --popover: oklch(0.305 0 0);
-  --popover-foreground: oklch(0.965 0 0);
-  --primary: oklch(0.965 0 0);
-  --primary-foreground: oklch(0.155 0 0);
-  --secondary: oklch(0.335 0 0);
-  --secondary-foreground: oklch(0.965 0 0);
-  --muted: oklch(0.305 0 0);
-  --muted-foreground: oklch(0.78 0 0);
-  --accent: oklch(0.365 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
+  /* Deep tech dark mode with neon blue accents and rich contrast. */
+  --background: oklch(0.08 0 0);        /* Deep black #0a0a0a */
+  --foreground: oklch(0.92 0 0);        /* Soft white #e5e5e5 */
+  --card: oklch(0.12 0 0);              /* Elevated surface #141414 */
+  --card-foreground: oklch(0.92 0 0);
+  --popover: oklch(0.15 0 0);           /* Popover surface #1a1a1a */
+  --popover-foreground: oklch(0.92 0 0);
+  --primary: oklch(0.608 0.204 254.6);  /* Neon blue #3b82f6 */
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.20 0 0);         /* Secondary surface */
+  --secondary-foreground: oklch(0.92 0 0);
+  --muted: oklch(0.18 0 0);
+  --muted-foreground: oklch(0.65 0 0);  /* Muted text #a3a3a3 */
+  --accent: oklch(0.22 0 0);
+  --accent-foreground: oklch(0.92 0 0);
+  --destructive: oklch(0.61 0.238 27.33); /* Danger red #ef4444 */
   --destructive-foreground: oklch(0.985 0 0);
-  --success: oklch(0.696 0.17 162.48);
-  --success-foreground: oklch(0.145 0 0);
-  --warning: oklch(0.769 0.188 70.08);
-  --warning-foreground: oklch(0.145 0 0);
-  --info: oklch(0.68 0.17 237.323);
-  --info-foreground: oklch(0.145 0 0);
-  --neutral: oklch(0.76 0 0);
-  --neutral-foreground: oklch(0.155 0 0);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 17%);
-  --ring: oklch(0.68 0 0);
-  --chart-1: oklch(0.488 0.243 264.376);
-  --chart-2: oklch(0.696 0.17 162.48);
-  --chart-3: oklch(0.769 0.188 70.08);
-  --chart-4: oklch(0.627 0.265 303.9);
-  --chart-5: oklch(0.645 0.246 16.439);
-  --sidebar: oklch(0.225 0 0);
-  --sidebar-foreground: oklch(0.95 0 0);
-  --sidebar-primary: oklch(0.965 0 0);
-  --sidebar-primary-foreground: oklch(0.155 0 0);
-  --sidebar-accent: oklch(0.355 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 11%);
-  --sidebar-ring: oklch(0.68 0 0);
-  --skeleton-base: oklch(0.335 0 0);
-  --skeleton-highlight: oklch(0.44 0 0);
+  --success: oklch(0.63 0.187 165.39);  /* Success green #10b981 */
+  --success-foreground: oklch(0.985 0 0);
+  --warning: oklch(0.76 0.188 70.08);   /* Warning amber #f59e0b */
+  --warning-foreground: oklch(0.08 0 0);
+  --info: oklch(0.61 0.187 237.32);     /* Info cyan #06b6d4 */
+  --info-foreground: oklch(0.985 0 0);
+  --neutral: oklch(0.65 0 0);
+  --neutral-foreground: oklch(0.92 0 0);
+  --border: oklch(0.18 0 0);            /* Subtle border #262626 */
+  --input: oklch(0.15 0 0);             /* Input background */
+  --ring: oklch(0.608 0.204 254.6);     /* Focus ring matches primary */
+  --chart-1: oklch(0.608 0.204 254.6);  /* Blue */
+  --chart-2: oklch(0.63 0.187 165.39);  /* Green */
+  --chart-3: oklch(0.76 0.188 70.08);   /* Amber */
+  --chart-4: oklch(0.61 0.187 285.0);   /* Purple #8b5cf6 */
+  --chart-5: oklch(0.61 0.238 27.33);   /* Red */
+  --sidebar: oklch(0.10 0 0);           /* Sidebar background */
+  --sidebar-foreground: oklch(0.92 0 0);
+  --sidebar-primary: oklch(0.608 0.204 254.6);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.15 0 0);
+  --sidebar-accent-foreground: oklch(0.92 0 0);
+  --sidebar-border: oklch(0.18 0 0);
+  --sidebar-ring: oklch(0.608 0.204 254.6);
+  --skeleton-base: oklch(0.20 0 0);
+  --skeleton-highlight: oklch(0.26 0 0);
   --table-row: var(--background);
   --table-header: color-mix(
     in oklch,
