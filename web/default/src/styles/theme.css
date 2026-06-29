@@ -123,6 +123,14 @@ For commercial licensing, please contact support@quantumnous.com
   --color-bg-elevated: var(--bg-elevated);
   --color-bg-border: var(--bg-border);
   --color-bg-glass: var(--bg-glass);
+  --color-border: var(--bg-border);
+  --color-ring: var(--accent-primary);
+  --color-background: var(--bg-deepest);
+  --color-foreground: var(--text-primary);
+  --color-card: var(--bg-surface);
+  --color-sidebar: var(--bg-elevated);
+  --color-input: var(--bg-elevated);
+  --color-primary: var(--accent-primary);
 
   --color-text-primary: var(--text-primary);
   --color-text-secondary: var(--text-secondary);

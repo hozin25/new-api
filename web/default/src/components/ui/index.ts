@@ -19,7 +19,8 @@ For commercial licensing, please contact support@quantumnous.com
 
 // Button component (created in parallel task)
 export { Button } from './button'
+export type { ButtonProps } from './button'
 
 // Card component
-export { Card, CardHeader, CardTitle, CardContent } from './card'
-export type { CardProps, CardHeaderProps, CardTitleProps, CardContentProps } from './card'
+export { Card, CardHeader, CardTitle, CardContent, CardDescription, CardFooter, CardAction } from './card'
+export type { CardProps, CardHeaderProps, CardTitleProps, CardContentProps, CardDescriptionProps, CardFooterProps, CardActionProps } from './card'

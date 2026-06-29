@@ -22,6 +22,7 @@ import { cn } from '@/lib/utils'
 export interface CardProps extends React.HTMLAttributes<HTMLDivElement> {
   variant?: 'solid' | 'glass'
   hoverable?: boolean
+  size?: string
 }
 
 const Card = React.forwardRef<HTMLDivElement, CardProps>(
@@ -104,4 +105,49 @@ const CardContent = React.forwardRef<HTMLDivElement, CardContentProps>(
 )
 CardContent.displayName = 'CardContent'
 
-export { Card, CardHeader, CardTitle, CardContent }
+export interface CardDescriptionProps extends React.HTMLAttributes<HTMLParagraphElement> {}
+
+const CardDescription = React.forwardRef<HTMLParagraphElement, CardDescriptionProps>(
+  ({ className, ...props }, ref) => {
+    return (
+      <p
+        ref={ref}
+        className={cn('text-sm text-[var(--text-secondary)]', className)}
+        {...props}
+      />
+    )
+  }
+)
+CardDescription.displayName = 'CardDescription'
+
+export interface CardFooterProps extends React.HTMLAttributes<HTMLDivElement> {}
+
+const CardFooter = React.forwardRef<HTMLDivElement, CardFooterProps>(
+  ({ className, ...props }, ref) => {
+    return (
+      <div
+        ref={ref}
+        className={cn('flex items-center p-6 pt-0', className)}
+        {...props}
+      />
+    )
+  }
+)
+CardFooter.displayName = 'CardFooter'
+
+export interface CardActionProps extends React.HTMLAttributes<HTMLDivElement> {}
+
+const CardAction = React.forwardRef<HTMLDivElement, CardActionProps>(
+  ({ className, ...props }, ref) => {
+    return (
+      <div
+        ref={ref}
+        className={cn('flex items-center gap-2', className)}
+        {...props}
+      />
+    )
+  }
+)
+CardAction.displayName = 'CardAction'
+
+export { Card, CardHeader, CardTitle, CardContent, CardDescription, CardFooter, CardAction }
